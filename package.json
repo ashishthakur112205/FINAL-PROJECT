@@ -1,0 +1,13 @@
+{
+  "name": "realestate-ranchi",
+  "version": "1.0.0",
+  "description": "RealEstate Ranchi (1Acre) Web Application with Express Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

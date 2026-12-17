@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+  <title>Help &amp; Support - 1 ACRE</title>
+</head>
+
+<body>
+  <!-- Unified 1 ACRE Navbar -->
+  <header class="acre-header">
+    <nav class="navbar navbar-expand-lg acre-navbar">
+      <div class="container-fluid acre-nav-container">
+        <!-- Brand Logo: 1 ACRE -->
+        <a class="acre-brand" href="index.html">
+          <span class="acre-brand-icon"><i class="fa-solid fa-building-columns"></i></span>
+          <span class="acre-brand-text">1 <span>ACRE</span></span>
+          <span class="acre-brand-city">RANCHI</span>
+        </a>
+
+        <button class="navbar-toggler acre-toggler" type="button" data-toggle="collapse" data-target="#mainAcreNavbar"
+          aria-controls="mainAcreNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainAcreNavbar">
+          <ul class="navbar-nav mx-auto acre-main-links">
+            <li class="nav-item ">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="properties.html">Properties</a>
+            </li>
+            <li class="nav-item dropdown ">
+              <a class="nav-link dropdown-toggle" href="#" id="flatsDropdown" role="button" data-toggle="dropdown"
+                aria-expanded="false">
+                Flats
+              </a>
+              <div class="dropdown-menu acre-nav-dd" aria-labelledby="flatsDropdown">
+                <a class="dropdown-item" href="1-BHK.html">1-BHK Flats</a>
+                <a class="dropdown-item" href="2-BHK.html">2-BHK Flats</a>
+                <a class="dropdown-item" href="3-BHK.html">3-BHK Flats</a>
+              </div>
+            </li>
+            <li class="nav-item dropdown ">
+              <a class="nav-link dropdown-toggle" href="#" id="ranchiDropdown" role="button" data-toggle="dropdown"
+                aria-expanded="false">
+                Ranchi Areas
+              </a>
+              <div class="dropdown-menu acre-nav-dd" aria-labelledby="ranchiDropdown">
+                <a class="dropdown-item" href="properties.html?search=Morabadi">Morabadi</a>
+                <a class="dropdown-item" href="properties.html?search=Ratu%20Road">Ratu Road</a>
+                <a class="dropdown-item" href="properties.html?search=Karamtoli">Karamtoli</a>
+                <a class="dropdown-item" href="properties.html?search=Kanke">Kanke</a>
+                <a class="dropdown-item" href="butimore.html">Bootimore</a>
+                <a class="dropdown-item" href="properties.html?search=Namkum">Namkum</a>
+              </div>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="loan.html">Loans</a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="help.html">Help</a>
+            </li>
+          </ul>
+
+          <div class="acre-nav-actions">
+            <form class="acre-search-form" onsubmit="handleSearch(event)">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="searchInput" placeholder="Search Ranchi locality or BHK...">
+              <button type="submit">Search</button>
+            </form>
+
+            <button type="button" class="acre-login-pill" onclick="openModal()">
+              <i class="fa-solid fa-user"></i> Login
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+<main class="container my-5">
+    <div class="details-card">
+      <h2>Frequently Asked Questions</h2>
+      <h3 class="mt-3">1. How do I list my property?</h3>
+      <p class="text-muted">You can list your property by clicking on the Sell menu on the homepage or contacting our Ranchi team directly.</p>
+
+      <h3 class="mt-3">2. How do I contact the property owner or agent?</h3>
+      <p class="text-muted">Click on the Contact button on any advisor card or reach us via phone or email.</p>
+
+      <h3 class="mt-3">3. Is my personal information secure?</h3>
+      <p class="text-muted">Yes, we keep your inquiry and contact information private.</p>
+    </div>
+
+    <div class="details-card">
+      <h2>Contact Support</h2>
+      <p class="mb-1">Email: <a href="mailto:1Acre@gmail.com">1Acre@gmail.com</a></p>
+      <p class="mb-1">Phone: +91-9876543205</p>
+      <p class="mb-0">Live Chat: Available 9 AM - 6 PM IST</p>
+    </div>
+  </main>
+
+  <!-- Auth Modal (Login / Register) -->
+  <div id="authModal" class="modal">
+    <div class="modal-content">
+      <button type="button" class="modal-close-btn" onclick="closeModal()">&times;</button>
+
+      <div id="loginForm">
+        <h2><i class="fas fa-sign-in-alt"></i> Login to 1 ACRE</h2>
+        <form id="loginFormElement">
+          <div class="input-box">
+            <i class="fas fa-user"></i>
+            <input type="text" id="loginUsername" placeholder="Username" required>
+          </div>
+          <div class="input-box mt-2">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="loginPassword" placeholder="Password" required>
+          </div>
+          <button type="submit" class="modal-submit-btn mt-3">Login</button>
+        </form>
+        <div class="toggle-link" onclick="showRegister()">Don't have an account? Register</div>
+      </div>
+
+      <div id="registerForm" style="display: none;">
+        <h2><i class="fas fa-user-plus"></i> Create 1 ACRE Account</h2>
+        <form id="registerFormElement">
+          <div class="input-box">
+            <i class="fas fa-user"></i>
+            <input type="text" id="regUsername" placeholder="Username" required>
+          </div>
+          <div class="input-box mt-2">
+            <i class="fas fa-envelope"></i>
+            <input type="email" id="regEmail" placeholder="Email" required>
+          </div>
+          <div class="input-box mt-2">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="regPassword" placeholder="Password" required>
+          </div>
+          <button type="submit" class="modal-submit-btn mt-3">Register</button>
+        </form>
+        <div class="toggle-link" onclick="showLogin()">Already have an account? Login</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-bar text-center">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 1 ACRE Inc. All rights reserved.</p>
+    </div>
+  </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+    integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"
+    integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+"
+    crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

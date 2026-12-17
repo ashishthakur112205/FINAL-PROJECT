@@ -2,522 +2,587 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
-        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
-
-    <link href="css/style.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href='https://fonts.googleapis.com/css?family=Sofia' rel='stylesheet'>
-    <title>Home| REALESTATE</title>
-
-
-
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+  <title>Home | 1 ACRE Ranchi</title>
 </head>
 
 <body>
+  <!-- Unified 1 ACRE Navbar -->
+  <header class="acre-header">
+    <nav class="navbar navbar-expand-lg acre-navbar">
+      <div class="container-fluid acre-nav-container">
+        <!-- Brand Logo: 1 ACRE -->
+        <a class="acre-brand" href="index.html">
+          <span class="acre-brand-icon"><i class="fa-solid fa-building-columns"></i></span>
+          <span class="acre-brand-text">1 <span>ACRE</span></span>
+          <span class="acre-brand-city">RANCHI</span>
+        </a>
 
-    <!-- navbar  -->
-    <section class="navbar-section">
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
-            <img src="img/L2.jpg" alt="Logo" class="navbar-brand" style="width: 100px; height: 50px;">
-            <a class="navbar-brand" href="index.html"><h1>1ACRE</h1></a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
-                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+        <button class="navbar-toggler acre-toggler" type="button" data-toggle="collapse" data-target="#mainAcreNavbar"
+          aria-controls="mainAcreNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
 
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav mr-auto">
-                    <li class="nav-item active">
-                        <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
-                    </li>
-
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown"
-                            aria-expanded="false">
-                            Ranchi
-                        </a>
-                        <div class="dropdown-menu">
-                            <a class="dropdown-item" href="morabadi.html">Morabadi</a>
-                            <a class="dropdown-item" href="Raturoad.html">Raturoad</a>
-                            <a class="dropdown-item" href="karamtoli.html">karamtoli</a>
-                            <a class="dropdown-item" href="kanke.html">Kanke</a>
-                            <a class="dropdown-item" href="Bootimore.html">Bootimore</a>
-                            <a class="dropdown-item" href="namkum.html">Namkum</a>
-
-                        </div>
-                    </li>
-
-                </ul>
-                <form class="form-inline my-2 my-lg-0">
-                    <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
-                    <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
-                </form>
-            </div>
-        </nav>
-    </section>
-    <section class="c">
-        <!-- Example split danger button -->
-        <div class="btn-group">
-            <button type="button" class="btn btn-danger">Buy</button>
-            <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-toggle="dropdown"
+        <div class="collapse navbar-collapse" id="mainAcreNavbar">
+          <ul class="navbar-nav mx-auto acre-main-links">
+            <li class="nav-item active">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="properties.html">Properties</a>
+            </li>
+            <li class="nav-item dropdown ">
+              <a class="nav-link dropdown-toggle" href="#" id="flatsDropdown" role="button" data-toggle="dropdown"
                 aria-expanded="false">
-                <span class="sr-only">Toggle Dropdown</span>
-            </button>
-            <div class="container-mt-3">
-                <div class="row">
-                    <div class="col-md-3">
-                        <div class="dropdown-menu">
-                            <a class="dropdown-item" href="#">Popular Choices</a>
-                            <div class="dropdown-divider"></div>
-
-                            <a class="dropdown-item" href="#">Ready to move</a>
-                            <a class="dropdown-item" href="#">Owner Properties</a>
-                            <a class="dropdown-item" href="#">Budget homes</a>
-                            <a class="dropdown-item" href="#">Premium homes</a>
-                            <a class="dropdown-item" href="#">New projects</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- Example split danger button -->
-        <div class="btn-group">
-            <button type="button" class="btn btn-danger">Rent</button>
-            <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-toggle="dropdown"
+                Flats
+              </a>
+              <div class="dropdown-menu acre-nav-dd" aria-labelledby="flatsDropdown">
+                <a class="dropdown-item" href="1-BHK.html">1-BHK Flats</a>
+                <a class="dropdown-item" href="2-BHK.html">2-BHK Flats</a>
+                <a class="dropdown-item" href="3-BHK.html">3-BHK Flats</a>
+              </div>
+            </li>
+            <li class="nav-item dropdown ">
+              <a class="nav-link dropdown-toggle" href="#" id="ranchiDropdown" role="button" data-toggle="dropdown"
                 aria-expanded="false">
-                <span class="sr-only">Toggle Dropdown</span>
+                Ranchi Areas
+              </a>
+              <div class="dropdown-menu acre-nav-dd" aria-labelledby="ranchiDropdown">
+                <a class="dropdown-item" href="properties.html?search=Morabadi">Morabadi</a>
+                <a class="dropdown-item" href="properties.html?search=Ratu%20Road">Ratu Road</a>
+                <a class="dropdown-item" href="properties.html?search=Karamtoli">Karamtoli</a>
+                <a class="dropdown-item" href="properties.html?search=Kanke">Kanke</a>
+                <a class="dropdown-item" href="butimore.html">Bootimore</a>
+                <a class="dropdown-item" href="properties.html?search=Namkum">Namkum</a>
+              </div>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="loan.html">Loans</a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="help.html">Help</a>
+            </li>
+          </ul>
+
+          <div class="acre-nav-actions">
+            <form class="acre-search-form" onsubmit="handleSearch(event)">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="searchInput" placeholder="Search Ranchi locality or BHK...">
+              <button type="submit">Search</button>
+            </form>
+
+            <button type="button" class="acre-login-pill" onclick="openModal()">
+              <i class="fa-solid fa-user"></i> Login
             </button>
-            <div class="dropdown-menu">
-                <a class="dropdown-item" href="#">Popular Choices</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Owner Properties</a>
-                <a class="dropdown-item" href="#">verified Properties</a>
-                <a class="dropdown-item" href="#">Bachelor Friendly homes</a>
-                <a class="dropdown-item" href="#">Immediately Available</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-            </div>
-        </div>
-        <!-- Example split danger button -->
-        <div class="btn-group">
-            <button type="button" class="btn btn-danger">sell</button>
-            <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-toggle="dropdown"
-                aria-expanded="false">
-                <span class="sr-only">Toggle Dropdown</span>
-            </button>
-            <div class="dropdown-menu">
-                <a class="dropdown-item" href="#">For Owner</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Post Property</a>
-                <a class="dropdown-item" href="#">My dashboard</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Sell Rent Ad Packages</a>
-                <a class="dropdown-item" href="#">+91-9876543205 / Email Us</a>
-            </div>
-        </div>
-        <!-- Example split danger button -->
-        <div class="btn-group">
-            <button type="button" class="btn btn-danger">Home loans</button>
-            <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-toggle="dropdown"
-                aria-expanded="false">
-                <span class="sr-only">Toggle Dropdown</span>
-            </button>
-            <div class="dropdown-menu">
-                <a class="dropdown-item" href="#">Apply Now</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Home Loans</a>
-                <a class="dropdown-item" href="#">Balance Transfer</a>
+<!-- 99acres-Inspired Hover Mega Action Bar -->
+  <section class="acre-hover-bar" aria-label="Property Categories and Hover Mega Menu">
+    <div class="acre-hover-inner">
+      <div class="acre-nav-list">
 
-                <a class="dropdown-item" href="#">Loan Against Property</a>
+        <!-- 1. BUY -->
+        <div class="acre-hover-item">
+          <a href="properties.html" class="acre-trigger">
+            <i class="fa-solid fa-house"></i> Buy <i class="fa-solid fa-chevron-down acre-caret"></i>
+          </a>
+          <div class="acre-mega-dropdown">
+            <div class="acre-dd-grid">
+              <div class="acre-dd-col">
+                <div class="acre-dd-title">Popular Choices</div>
+                <a href="properties.html" class="acre-dd-link">Owner Properties in Ranchi</a>
+                <a href="1-BHK.html" class="acre-dd-link">Ready to Move Homes</a>
+                <a href="3-BHK.html" class="acre-dd-link">Budget Homes</a>
+                <a href="properties.html" class="acre-dd-link">Premium Villas &amp; Flats</a>
+              </div>
+              <div class="acre-dd-col">
+                <div class="acre-dd-title">By BHK &amp; Type</div>
+                <a href="1-BHK.html" class="acre-dd-link">1-BHK Flats</a>
+                <a href="2-BHK.html" class="acre-dd-link">2-BHK Flats</a>
+                <a href="3-BHK.html" class="acre-dd-link">3-BHK Flats</a>
+                <a href="butimore.html" class="acre-dd-link">Bootimore Plots &amp; Homes</a>
+              </div>
             </div>
-        </div>
-        <!-- Example split danger button -->
-        <div class="btn-group">
-            <button type="button" class="btn btn-danger">Home Interior</button>
-            <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-toggle="dropdown"
-                aria-expanded="false">
-                <span class="sr-only">Toggle Dropdown</span>
-            </button>
-            <div class="dropdown-menu">
-                <a class="dropdown-item" href="#">Explore Our Services</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Home Interior Design Services</a>
-                <a class="dropdown-item" href="#">Interior Designers in Ranchi</a>
-
-            </div>
-        </div>
-        <!-- Example split danger button -->
-        <div class="btn-group">
-            <button type="button" class="btn btn-danger">MB Advice</button>
-            <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-toggle="dropdown"
-                aria-expanded="false">
-                <span class="sr-only">Toggle Dropdown</span>
-            </button>
-            <div class="dropdown-menu">
-                <a class="dropdown-item" href="#">Action</a>
-                <a class="dropdown-item" href="#">Another action</a>
-                <a class="dropdown-item" href="#">Something else here</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Separated link</a>
-            </div>
-        </div>
-        <!-- Example split danger button -->
-        <div class="btn-group">
-            <button type="button" class="btn btn-danger">Help</button>
-            <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-toggle="dropdown"
-                aria-expanded="false">
-                <span class="sr-only">Toggle Dropdown</span>
-            </button>
-            <div class="dropdown-menu">
-                <a class="dropdown-item" href="#">Action</a>
-                <a class="dropdown-item" href="#">Another action</a>
-                <a class="dropdown-item" href="#">Something else here</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Separated link</a>
-            </div>
-        </div>
-        <!-- Example split danger button -->
-        <div class="btn-group">
-            <button type="button" class="btn btn-danger">Action</button>
-            <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-toggle="dropdown"
-                aria-expanded="false">
-                <span class="sr-only">Toggle Dropdown</span>
-            </button>
-            <div class="dropdown-menu">
-                <a class="dropdown-item" href="#">Action</a>
-                <a class="dropdown-item" href="#">Another action</a>
-                <a class="dropdown-item" href="#">Something else here</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Separated link</a>
-            </div>
-        </div>
-    </section>
-    <!-- carousel -->
-    <section>
-        <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
-            <ol class="carousel-indicators">
-                <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
-                <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
-                <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
-            </ol>
-            <div class="carousel-inner">
-                <div class="carousel-item">
-                    <img src="img/a4.jpg" class="d-block w-100" alt="...">
-                </div>
-                <div class="carousel-item active">
-                    <img src="img/a3.jpg" class="d-block w-100" alt="...">
-                </div>
-
-                <div class="carousel-item">
-                    <img src="img/a5.jpg" class="d-block w-100" alt="...">
-                </div>
-            </div>
-            <button class="carousel-control-prev" type="button" data-target="#carouselExampleIndicators"
-                data-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="sr-only">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-target="#carouselExampleIndicators"
-                data-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="sr-only">Next</span>
-            </button>
+          </div>
         </div>
 
-        <div class="container mt-3 text-center">
-            <h1 style="color:rgb(0, 0, 0)"><i>Welcome to REALESTATE</i></h1>
-            <p>Your one-stop solution for all real estate needs.</p>
-
-        </div>
-        <section class="b">
-
-            <div class="container mt-10 text-center"
-                style="background-color: rgb(255, 255, 255); padding: 20px; border-radius: 10px;">
-                <h1 style="color: rgb(0, 0, 0);"><b><i>We've got properties for everyone </i></b> </h1>
-                <div class="row">
-                    <div class="col-md-3">
-                        <div class="card bg-dark text-white">
-                            <img src="img/b1.jpg" class="card-img" alt="...">
-                            <div class="card-img-overlay">
-                                <h2>52662</h2>
-                                <h5>Owner Properties</h5>
-                                <a href="#"><button>Explore <i class="fa-solid fa-arrow-right"></i></button></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="card bg-dark text-white">
-                            <img src="img/b2.jpg" class="card-img" alt="..."></a>
-                            <div class="card-img-overlay">
-                                <h2> 1000</h2>
-                                <h5> Projects</h5>
-                                <a href="#"> <button>Explore <i class="fa-solid fa-arrow-right"></i></button></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="card bg-dark text-white">
-                            <img src="img/b3.jpg" class="card-img" alt="...">
-                            <div class="card-img-overlay">
-                                <h2>45238</h2>
-                                <h5> Ready to move in</h5>
-                                <a href="#"> <button>Explore <i class="fa-solid fa-arrow-right"></i></button></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="card bg-dark text-white">
-                            <img src="img/b3.jpg" class="card-img" alt="...">
-                            <div class="card-img-overlay">
-                                <h2 style="color:rgb(0, 0, 0);">1900</h2>
-                                <h4> Budget Homes</h4>
-                                <a href="#"> <button>Explore <i class="fa-solid fa-arrow-right"></i></button></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <!-- 2. RENT -->
+        <div class="acre-hover-item">
+          <a href="2-BHK.html" class="acre-trigger">
+            <i class="fa-solid fa-key"></i> Rent <i class="fa-solid fa-chevron-down acre-caret"></i>
+          </a>
+          <div class="acre-mega-dropdown">
+            <div class="acre-dd-grid">
+              <div class="acre-dd-col">
+                <div class="acre-dd-title">Rental Choices</div>
+                <a href="1-BHK.html" class="acre-dd-link">Bachelor Friendly Homes</a>
+                <a href="2-BHK.html" class="acre-dd-link">Immediately Available</a>
+                <a href="3-BHK.html" class="acre-dd-link">Verified Family Flats</a>
+                <a href="properties.html" class="acre-dd-link">Owner Rental Listings</a>
+              </div>
+              <div class="acre-dd-col">
+                <div class="acre-dd-title">Ranchi Zones</div>
+                <a href="properties.html?search=Morabadi" class="acre-dd-link">Morabadi</a>
+                <a href="properties.html?search=Ratu%20Road" class="acre-dd-link">Ratu Road</a>
+                <a href="properties.html?search=Karamtoli" class="acre-dd-link">Karamtoli</a>
+                <a href="properties.html?search=Kanke" class="acre-dd-link">Kanke</a>
+              </div>
             </div>
-            </div>
-
-
-
-        </section>
-        <section class="a">
-            <div class="container mt-5">
-                <h2 style="color: rgb(255, 255, 255);"><b><i>Popular Owner Properties </i></b> </h2>
-                <div class="row">
-                    <div class="col-md-3">
-                        <div class="card">
-                            <img src="img/k1.jpg" class="card-img-top" alt="Property 1">
-                            <div class="card-body" style="background-color: rgb(10, 6, 6);">
-                                <h5 class="card-title">2-BHK Flat</h5>
-                                <p class="card-text">1.30 cr.| 2166 sqft</p>
-                                <p class="card-text">Morabadi Ranchi</p>
-                                <p class="card-text">Under Construction</p>
-                                <a href="2-bhk.html" class="btn btn-primary">View Details <i
-                                        class="fa-solid fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-3">
-                        <div class="card">
-                            <img src="img/k2.jpg" class="card-img-top" alt="Property 2">
-                            <div class="card-body" style="background-color: rgb(10, 6, 6);">
-                                <h5 class="card-title">1-BHK Flat</h5>
-                                <p class="card-text">65 Lac | 400 sqft</p>
-                                <p class="card-text">Raturoad Ranchi</p>
-                                <p class="card-text">Ready to Move</p>
-                                <a href="raturoad.html" class="btn btn-primary">View Details <i
-                                        class="fa-solid fa-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="card">
-                            <img src="img/k3.jpg" class="card-img-top" alt="Property 3">
-                            <div class="card-body" style="background-color: rgb(10, 6, 6);">
-                                <h5 class="card-title">3-BHK Flate</h5>
-                                <p class="card-text"> 2.30 Cr.| 3166 sqft</p>
-                                <p class="card-text">Karamtoli Ranchi</p>
-                                <p class="card-text">Ready to Move</p>
-                                </p>
-                                <a href="karamtoli.html" class="btn btn-primary">View Details <i
-                                        class="fa-solid fa-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="card">
-                            <img src="img/k4.jpg" class="card-img-top" alt="Property 3">
-                            <div class="card-body" style="background-color: rgb(10, 6, 6);">
-                                <h5 class="card-title">4-BHK Flat</h5>
-                                <p class="card-text">4.15 Cr.| 4080 sqft</p>
-                                <p class="card-text">Kanke Ranchi</p>
-                                <p class="card-text">Ready to Move</p>
-                                <a href="kanke.html" class="btn btn-primary">View Details <i
-                                        class="fa-solid fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
-        </section>
-        <section>
-
-            <div class="container mt-4">
-                <h2 style="color:black"><b><i> Preferred Agents in Ranchi</i></b></h2>
-                <div class="row">
-                    <div class="col-md-3">
-                        <div class="card">
-                            <img src="img/b5.png" alt="John" style="width:100%">
-                            <h3>Mr.Anubhav</h3>
-                            <p class="title">CEO & Founder, Example</p>
-                            <p>RTCIT,Ranchi </p>
-                            <div style="margin: 24px 0;">
-                                <a href="https://www.instagram.com/anubhav6378?igsh=MXNldjc4Z2ZjOXYzYg=="> <i
-                                        class="fa-brands fa-instagram"></i></a>
-                                <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-
-                            </div>
-                            <p><button>Contact</button></p>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="card">
-                            <img src="img/b7.jpg" alt="John" style="width:100%">
-                            <h3>Mr.Ashish</h3>
-                            <p class="title">CEO & Founder</p>
-                            <p>KEET University , Bhuneshwar</p>
-                            <div style="margin: 0 24px;">
-                                <a href="https://www.instagram.com/ashishthakur___0011?igsh=ZGtncDgwNGg2eXEx"> <i
-                                        class="fa-brands fa-instagram"></i></a>
-                                <a href=""><i class="fa-brands fa-facebook"></i></a>
-                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-
-                            </div>
-                            <p><button>Contact</button></p>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="card">
-                            <img src="img/b6.jpg" alt="John" style="width:100%">
-                            <h3>Mr.Gagandeep</h3>
-                            <p class="title">CEO & Founder, Example</p>
-                            <p>RTCIT , Ranchi</p>
-                            <div style="margin: 24px 0;">
-                                <a href="https://www.instagram.com/gaganchoudhary8055?igsh=NzZnemFjZXk1dno0"><i
-                                        class="fa-brands fa-instagram"></i></a>
-                                <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-
-                            </div>
-                            <p><button>Contact</button></p>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="card">
-                            <img src="img/b8.png" alt="John" style="width:100%">
-                            <h3>Mr.Aayush</h3>
-                            <p class="title">CEO & Founder, Example</p>
-                            <p>Rtcit.ranchi</p>
-                            <div style="margin: 24px 0;">
-                                <a href="https://www.instagram.com/dh_4.0?igsh=MTZzeHJqM20xbnY4YQ=="> <i
-                                        class="fa-brands fa-instagram"></i></a>
-                                <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-
-                            </div>
-                            <p><button>Contact</button></p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-    </section>
-    <section class="mt-5">
-        <div class="container">
-            <hr>
-            <h2 style="color:rgb(11, 41, 237)">About Us</h2>
-            <hr>
-            <ul>
-                <p>We are dedicated to providing the best real estate services in Ranchi. Our team of experts is here to
-                    help you find your dream property.</p>
-                <p>With years of experience in the real estate market, we understand the needs of our clients and strive
-                    to exceed their expectations. Whether you are looking to buy, sell, or rent a property, we have the
-                    expertise to guide you through the process.</p>
-                <p>Our mission is to make real estate transactions smooth and hassle-free. We believe in transparency,
-                    integrity, and professionalism in all our dealings.</p>
-            </ul>
-        </div>
-    </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <!-- again carousel  -->
-    <section>
-
-        <div id="carouselExampleSlidesOnly" class="carousel slide" data-ride="carousel">
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <img src="img/a6.jpg" class="d-block w-100" alt="...">
-                </div>
-            </div>
+          </div>
         </div>
 
-        <div class="container mt-5">
-            <h1>Featured Properties</h1>
-            <p>Explore our exclusive Properties.</p>
-            <button type="button" class="btn btn-primary">View Properties</button>
+        <!-- 3. SELL -->
+        <div class="acre-hover-item">
+          <a href="properties.html" class="acre-trigger">
+            <i class="fa-solid fa-tag"></i> Sell <i class="fa-solid fa-chevron-down acre-caret"></i>
+          </a>
+          <div class="acre-mega-dropdown">
+            <div class="acre-dd-col">
+              <div class="acre-dd-title">For Owners &amp; Sellers</div>
+              <a href="properties.html" class="acre-dd-link">Post Property Free / Featured</a>
+              <a href="2-BHK.html" class="acre-dd-link">Owner Dashboard Preview</a>
+              <a href="help.html" class="acre-dd-link">Call +91-9876543205</a>
+              <a href="mailto:1Acre@gmail.com" class="acre-dd-link">Email: 1Acre@gmail.com</a>
+            </div>
+          </div>
         </div>
-    </section>
 
-    <footer>
-        <div class="container text-center mt-5">
-            <p>&copy; 2025 REALESTATE. All rights reserved.</p>
-            <p>Follow us on:
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <!-- 4. LOANS -->
+        <div class="acre-hover-item">
+          <a href="loan.html" class="acre-trigger">
+            <i class="fa-solid fa-landmark"></i> Loans <i class="fa-solid fa-chevron-down acre-caret"></i>
+          </a>
+          <div class="acre-mega-dropdown">
+            <div class="acre-dd-col">
+              <div class="acre-dd-title">Home Finance</div>
+              <a href="loan.html" class="acre-dd-link">Apply for Home Loan</a>
+              <a href="loan.html" class="acre-dd-link">Loan Against Property</a>
+              <a href="loan.html" class="acre-dd-link">Balance Transfer</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. LOCALITIES (Ranchi Areas) -->
+        <div class="acre-hover-item">
+          <a href="properties.html" class="acre-trigger">
+            <i class="fa-solid fa-location-dot"></i> Localities <i class="fa-solid fa-chevron-down acre-caret"></i>
+          </a>
+          <div class="acre-mega-dropdown">
+            <div class="acre-dd-col">
+              <div class="acre-dd-title">Popular in Ranchi</div>
+              <a href="properties.html?search=Morabadi" class="acre-dd-link">Morabadi</a>
+              <a href="properties.html?search=Ratu%20Road" class="acre-dd-link">Ratu Road</a>
+              <a href="properties.html?search=Karamtoli" class="acre-dd-link">Karamtoli</a>
+              <a href="properties.html?search=Kanke" class="acre-dd-link">Kanke</a>
+              <a href="butimore.html" class="acre-dd-link">Bootimore</a>
+              <a href="properties.html?search=Namkum" class="acre-dd-link">Namkum</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. PROJECTS & COMMERCIAL -->
+        <div class="acre-hover-item">
+          <a href="properties.html" class="acre-trigger">
+            <i class="fa-solid fa-city"></i> Commercial <i class="fa-solid fa-chevron-down acre-caret"></i>
+          </a>
+          <div class="acre-mega-dropdown">
+            <div class="acre-dd-col">
+              <div class="acre-dd-title">Business &amp; Plots</div>
+              <a href="properties.html" class="acre-dd-link">Office Spaces in Ranchi</a>
+              <a href="butimore.html" class="acre-dd-link">Residential &amp; Commercial Plots</a>
+              <a href="properties.html" class="acre-dd-link">Luxury Villas</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. HELP & ABOUT -->
+        <div class="acre-hover-item">
+          <a href="help.html" class="acre-trigger">
+            <i class="fa-solid fa-circle-info"></i> Help &amp; Info <i class="fa-solid fa-chevron-down acre-caret"></i>
+          </a>
+          <div class="acre-mega-dropdown acre-dd-right">
+            <div class="acre-dd-col">
+              <div class="acre-dd-title">Support &amp; Company</div>
+              <a href="about.html" class="acre-dd-link">About 1 ACRE Ranchi</a>
+              <a href="help.html" class="acre-dd-link">Help Center &amp; FAQs</a>
+              <a href="javascript:void(0)" onclick="openContactModal('RealEstate Support')" class="acre-dd-link">Send an Inquiry</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="acre-right-badge">
+        <span class="acre-hot-tag"><i class="fa-solid fa-bolt"></i> Ranchi Verified</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero-carousel">
+    <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+      <ol class="carousel-indicators">
+        <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+        <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+        <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+      </ol>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/a3.jpg" alt="Ranchi Residential Property">
+        </div>
+        <div class="carousel-item">
+          <img src="img/a4.jpg" alt="Modern Homes in Ranchi">
+        </div>
+        <div class="carousel-item">
+          <img src="img/a5.jpg" alt="Prime 1 ACRE Plots">
+        </div>
+      </div>
+      <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+      </a>
+      <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="section-heading-box container">
+    <h1>Find a Home You'll Love in Ranchi</h1>
+    <p class="text-muted">Your one-stop solution for real estate across Morabadi, Ratu Road, Karamtoli, Kanke, Bootimore &amp; Namkum.</p>
+  </div>
+
+  <section class="stats-grid container mb-5">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3 mb-3">
+        <div class="card bg-dark text-white">
+          <img src="img/b1.jpg" alt="Owner Properties">
+          <div class="card-img-overlay">
+            <h2>52,662</h2>
+            <h5>Owner Properties</h5>
+            <a href="properties.html"><button type="button" class="explore-pill-btn">Explore <i class="fa-solid fa-arrow-right"></i></button></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 mb-3">
+        <div class="card bg-dark text-white">
+          <img src="img/b2.jpg" alt="Projects">
+          <div class="card-img-overlay">
+            <h2>1,000</h2>
+            <h5>Projects</h5>
+            <a href="1-BHK.html"><button type="button" class="explore-pill-btn">Explore <i class="fa-solid fa-arrow-right"></i></button></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 mb-3">
+        <div class="card bg-dark text-white">
+          <img src="img/b3.jpg" alt="Ready to Move">
+          <div class="card-img-overlay">
+            <h2>45,238</h2>
+            <h5>Ready to Move In</h5>
+            <a href="2-BHK.html"><button type="button" class="explore-pill-btn">Explore <i class="fa-solid fa-arrow-right"></i></button></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 mb-3">
+        <div class="card bg-dark text-white">
+          <img src="img/B9.jpg" alt="Budget Homes">
+          <div class="card-img-overlay">
+            <h2>1,900</h2>
+            <h4>Budget Homes</h4>
+            <a href="3-BHK.html"><button type="button" class="explore-pill-btn">Explore <i class="fa-solid fa-arrow-right"></i></button></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container my-5">
+    <div class="details-card">
+      <h2>About Us</h2>
+      <p>We are dedicated to providing the best real estate services in Ranchi. Our team helps you find your dream property with transparency, integrity, and professionalism.</p>
+      <a href="about.html" class="btn btn-primary btn-sm mt-2">Read More <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <section class="popular-properties-wrapper container">
+    <h2 class="mb-4 font-weight-bold">Popular Owner Properties</h2>
+    <div class="row">
+      <div class="col-sm-6 col-lg-3 mb-4">
+        <div class="property-card">
+          <img src="img/k1.jpg" alt="2-BHK Flat">
+          <div class="card-body">
+            <div>
+              <h5 class="card-title">2-BHK Flat</h5>
+              <p class="card-text"><strong>₹1.30 Cr</strong> | 2,166 sqft</p>
+              <p class="card-text">Morabadi, Ranchi</p>
+              <p class="card-text">Under Construction</p>
+            </div>
+            <a href="2-BHK.html" class="btn btn-primary btn-sm mt-3">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3 mb-4">
+        <div class="property-card">
+          <img src="img/k2.jpg" alt="1-BHK Flat">
+          <div class="card-body">
+            <div>
+              <h5 class="card-title">1-BHK Flat</h5>
+              <p class="card-text"><strong>₹65 Lac</strong> | 400 sqft</p>
+              <p class="card-text">Ratu Road, Ranchi</p>
+              <p class="card-text">Ready to Move</p>
+            </div>
+            <a href="1-BHK.html" class="btn btn-primary btn-sm mt-3">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3 mb-4">
+        <div class="property-card">
+          <img src="img/k3.jpg" alt="3-BHK Flat">
+          <div class="card-body">
+            <div>
+              <h5 class="card-title">3-BHK Flat</h5>
+              <p class="card-text"><strong>₹2.30 Cr</strong> | 3,166 sqft</p>
+              <p class="card-text">Karamtoli, Ranchi</p>
+              <p class="card-text">Ready to Move</p>
+            </div>
+            <a href="3-BHK.html" class="btn btn-primary btn-sm mt-3">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3 mb-4">
+        <div class="property-card">
+          <img src="img/k4.jpg" alt="4-BHK Flat">
+          <div class="card-body">
+            <div>
+              <h5 class="card-title">4-BHK Flat</h5>
+              <p class="card-text"><strong>₹4.15 Cr</strong> | 4,080 sqft</p>
+              <p class="card-text">Kanke, Ranchi</p>
+              <p class="card-text">Ready to Move</p>
+            </div>
+            <a href="properties.html" class="btn btn-primary btn-sm mt-3">View Details <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container my-5">
+    <h2 class="mb-4 font-weight-bold">Preferred Agents in Ranchi</h2>
+    <div class="row">
+      <div class="col-sm-6 col-lg-3 mb-4">
+        <div class="agent-card">
+          <img src="img/b5.png" alt="Mr. Anubhav">
+          <div class="agent-info">
+            <div>
+              <h3>Mr. Anubhav</h3>
+              <p class="title">CEO &amp; Founder</p>
+              <p class="title">RTCIT, Ranchi</p>
+              <div class="social-links">
+                <a href="https://www.instagram.com/anubhav6378?igsh=MXNldjc4Z2ZjOXYzYg==" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
                 <a href="#"><i class="fa-brands fa-facebook"></i></a>
                 <a href="#"><i class="fa-brands fa-twitter"></i></a>
                 <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="#"><i class="fa-brands fa-youtube"></i></a>
-                <a href="#"><i class="fa-brands fa-google"></i></a>
-
-            </p>
+              </div>
+            </div>
+            <button type="button" class="open-btn" onclick="openContactModal('Mr. Anubhav')">Contact</button>
+          </div>
         </div>
+      </div>
 
-    </footer>
+      <div class="col-sm-6 col-lg-3 mb-4">
+        <div class="agent-card">
+          <img src="img/b7.jpg" alt="Mr. Ashish">
+          <div class="agent-info">
+            <div>
+              <h3>Mr. Ashish</h3>
+              <p class="title">CEO &amp; Founder</p>
+              <p class="title">RTCIT, Ranchi</p>
+              <div class="social-links">
+                <a href="https://www.instagram.com/ashishthakur___0011?igsh=ZGtncDgwNGg2eXEx" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+            </div>
+            <button type="button" class="open-btn" onclick="openContactModal('Mr. Ashish')">Contact</button>
+          </div>
+        </div>
+      </div>
 
+      <div class="col-sm-6 col-lg-3 mb-4">
+        <div class="agent-card">
+          <img src="img/b6.jpg" alt="Mr. Gagan">
+          <div class="agent-info">
+            <div>
+              <h3>Mr. Gagan</h3>
+              <p class="title">CEO &amp; Founder</p>
+              <p class="title">RTCIT, Ranchi</p>
+              <div class="social-links">
+                <a href="https://www.instagram.com/gaganchoudhary8055?igsh=NzZnemFjZXk1dno0" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+            </div>
+            <button type="button" class="open-btn" onclick="openContactModal('Mr. Gagan')">Contact</button>
+          </div>
+        </div>
+      </div>
 
+      <div class="col-sm-6 col-lg-3 mb-4">
+        <div class="agent-card">
+          <img src="img/b8.jpg" alt="Mr. Aayush">
+          <div class="agent-info">
+            <div>
+              <h3>Mr. Aayush</h3>
+              <p class="title">CEO &amp; Founder</p>
+              <p class="title">RTCIT, Ranchi</p>
+              <div class="social-links">
+                <a href="https://www.instagram.com/dh_4.0?igsh=MTZzeHJqM20xbnY4YQ==" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+            </div>
+            <button type="button" class="open-btn" onclick="openContactModal('Mr. Aayush')">Contact</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <section class="container my-5">
+    <div class="card overflow-hidden border-0 shadow-sm">
+      <img src="img/a6.jpg" alt="Exclusive Properties" style="max-height: 340px; width: 100%; object-fit: cover;">
+      <div class="p-4 bg-white">
+        <h2>Property Features</h2>
+        <p class="text-muted mb-3">Explore our exclusive Properties in Ranchi.</p>
+        <a href="properties.html"><button type="button" class="anu-view-btn">View</button></a>
+      </div>
+    </div>
+  </section>
 
+  <div id="contactModal" class="modal">
+    <div class="modal-content">
+      <button type="button" class="modal-close-btn" onclick="closeContactModal()">&times;</button>
+      <h2 id="contactModalTitle">Contact Us</h2>
+      <form id="contactInquiryForm">
+        <input type="text" id="contactName" placeholder="Your Name" required>
+        <input type="email" id="contactEmail" placeholder="Your Email" required>
+        <textarea id="contactMessage" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="modal-submit-btn">Send</button>
+      </form>
+    </div>
+  </div>
 
+  <div id="authModal" class="modal">
+    <div class="modal-content">
+      <button type="button" class="modal-close-btn" onclick="closeModal()">&times;</button>
 
+      <div id="loginForm">
+        <h2><i class="fas fa-sign-in-alt"></i> Login</h2>
+        <form id="loginFormElement">
+          <div class="input-box">
+            <i class="fas fa-user"></i>
+            <input type="text" id="loginUsername" placeholder="Username" required>
+          </div>
+          <div class="input-box mt-2">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="loginPassword" placeholder="Password" required>
+          </div>
+          <button type="submit" class="modal-submit-btn mt-3">Login</button>
+        </form>
+        <div class="toggle-link" onclick="showRegister()">Don't have an account? Register</div>
+      </div>
 
-    <!-- scripts -->
+      <div id="registerForm" style="display: none;">
+        <h2><i class="fas fa-user-plus"></i> Register</h2>
+        <form id="registerFormElement">
+          <div class="input-box">
+            <i class="fas fa-user"></i>
+            <input type="text" id="regUsername" placeholder="Username" required>
+          </div>
+          <div class="input-box mt-2">
+            <i class="fas fa-envelope"></i>
+            <input type="email" id="regEmail" placeholder="Email" required>
+          </div>
+          <div class="input-box mt-2">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="regPassword" placeholder="Password" required>
+          </div>
+          <button type="submit" class="modal-submit-btn mt-3">Register</button>
+        </form>
+        <div class="toggle-link" onclick="showLogin()">Already have an account? Login</div>
+      </div>
+    </div>
+  </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
-        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
-        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"
-        integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+"
-        crossorigin="anonymous"></script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h5>About Us</h5>
+          <p>We are a leading real estate company dedicated to providing quality housing solutions in Ranchi.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Contact Us</h5>
+          <p>Email: 1Acre@gmail.com</p>
+          <p>Address: Ranchi, Jharkhand</p>
+          <p>Phone: +91-9876543205</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>We Are Here</h5>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d234447.15549833997!2d85.15650348975244!3d23.343433825249168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e104aa5db7dd%3A0xdc09d49d6899f43e!2sRanchi%2C%20Jharkhand!5e0!3m2!1sen!2sin!4v1750610440888!5m2!1sen!2sin"
+            width="100%" height="180" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </footer>
 
+  <div class="bottom-bar text-center">
+    <div class="container">
+      <p class="mb-1">&copy; 2026 REALESTATE. All rights reserved.</p>
+      <p class="mb-0">
+        Follow us on:
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </p>
+    </div>
+  </div>
 
-
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+    integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"
+    integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+"
+    crossorigin="anonymous"></script>
+  <script src="script.js"></script>
 </body>
 
 </html>
